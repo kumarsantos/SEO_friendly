@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Rohan Kumar Blog</title>
+        <link>https://rohangautam.dev/</link>
+        <description>Senior Software Engineer. Building clean, scalable web experiences.</description>
+        <lastBuildDate>Sun, 01 Feb 2026 15:59:19 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[Production Resilience Patterns: Deep Dive into Distributed Systems Fundamentals]]></title>
+            <link>https://rohangautam.dev/blog/697f74db15b65064210e30e0</link>
+            <guid isPermaLink="false">https://rohangautam.dev/blog/697f74db15b65064210e30e0</guid>
+            <pubDate>Sun, 01 Feb 2026 21:14:00 GMT</pubDate>
+            <description><![CDATA[# Production Resilience Patterns: Deep Dive into Distributed Systems Fundamentals
+
+This isn't a tutorial. It's an exploration of *why* certain patterns exist, t]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Mastering Next.js: From Fundamentals to Architect-Level Expertise]]></title>
+            <link>https://rohangautam.dev/blog/68a72acccda4e7a79b4c2e5b</link>
+            <guid isPermaLink="false">https://rohangautam.dev/blog/68a72acccda4e7a79b4c2e5b</guid>
+            <pubDate>Thu, 21 Aug 2025 19:47:00 GMT</pubDate>
+            <description><![CDATA[# Mastering Next.js: From Fundamentals to Architect-Level Expertise  
+
+### Next.js has quickly become the **go-to framework for building scalable React applicat]]></description>
+        </item>
+        <item>
+            <title><![CDATA[⚔️ Server-First Next.js vs React CSR: A Deep Dive for Builders]]></title>
+            <link>https://rohangautam.dev/blog/68a698958ada72477bd5132e</link>
+            <guid isPermaLink="false">https://rohangautam.dev/blog/68a698958ada72477bd5132e</guid>
+            <pubDate>Thu, 21 Aug 2025 09:22:00 GMT</pubDate>
+            <description><![CDATA[**🚀 The Next.js App Router isn’t just SSR bolted onto React — it’s a server-first model that makes streaming, errors, caching, and SEO _the defaults_ rather th]]></description>
+        </item>
+        <item>
+            <title><![CDATA[🚀 Building a Scalable Monorepo: A Senior Engineer’s Tour of `fullstack-lab`]]></title>
+            <link>https://rohangautam.dev/blog/68a37f91c3c0a211198a18f0</link>
+            <guid isPermaLink="false">https://rohangautam.dev/blog/68a37f91c3c0a211198a18f0</guid>
+            <pubDate>Tue, 19 Aug 2025 00:48:00 GMT</pubDate>
+            <description><![CDATA[Modern full-stack development thrives on **consistency**, ⚡ **rapid iteration**, and 🤖 **automated deployment**.  
+This repository demonstrates how a **single ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[⚡️ Virtualization in Frontend Development (with React & @tanstack/react-virtual)]]></title>
+            <link>https://rohangautam.dev/blog/688aacef0ac295c7a625bd5c</link>
+            <guid isPermaLink="false">https://rohangautam.dev/blog/688aacef0ac295c7a625bd5c</guid>
+            <pubDate>Wed, 03 Jul 2024 04:14:00 GMT</pubDate>
+            <description><![CDATA[Welcome to the **Frontend System Design Essentials** series — where we dive into foundational concepts that help you build **scalable**, **performant**, and **m]]></description>
+        </item>
+        <item>
+            <title><![CDATA[🧵 Building a Recursive Nested Comment System in React (with Context & Hooks)]]></title>
+            <link>https://rohangautam.dev/blog/688aa4350d39fb46e58cf748</link>
+            <guid isPermaLink="false">https://rohangautam.dev/blog/688aa4350d39fb46e58cf748</guid>
+            <pubDate>Tue, 30 Jan 2024 04:22:00 GMT</pubDate>
+            <description><![CDATA[🎯 A step-by-step engineering blog based on my personal comment system:  
+[View Demo on CodeSandbox](#)
+
+---
+
+## 👋 The Problem
+
+While working on my blog archit]]></description>
+        </item>
+    </channel>
+</rss>
